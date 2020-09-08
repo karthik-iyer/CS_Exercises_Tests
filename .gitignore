@@ -1,0 +1,5 @@
+bin/
+debug/
+obj/
+config.bat
+node_modules
